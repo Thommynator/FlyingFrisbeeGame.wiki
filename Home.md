@@ -1,0 +1,21 @@
+# Getting started
+You want to start with coding? Consider the following steps:
+1. Download & install [Unity for Personal Use](https://store.unity.com/de/download-nuo)
+2. Install Visual Studio Code. Follow [this guide](https://code.visualstudio.com/docs/other/unity)
+3. Install and configure [Git](https://git-scm.com/) on your local machine
+4. (_optional_) Install [GitHub Desktop](https://desktop.github.com/) as a GUI for Git
+
+# Contribution
+Feel free to help me with my project. Either by **creating new issues** to provide new ideas or feature requests, or in form of **pull requests**. 
+
+## Issues
+### Feature / Idea / Improvement
+You have a nice idea for a new feature or you think about way to improve an existing feature? Cool! 👍
+Please use the [**Ideen Vorschlag Template**](https://github.com/Thommynator/FlyingFrisbeeGame/issues/new/choose).
+
+### Bug 🦗
+You found an unexpected behavior? Please tell use how to reproduce it. 
+Please use the [**Bug Report Template**](https://github.com/Thommynator/FlyingFrisbeeGame/issues/new/choose)
+
+## Pull Requests
+Always use an issue, that is linked to your pull request, if you want to contribute code to the project.
