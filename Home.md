@@ -1,9 +1,10 @@
 # Getting started
 You want to start with coding? Consider the following steps:
 1. Download & install [Unity for Personal Use](https://store.unity.com/de/download-nuo)
-2. Install Visual Studio Code. Follow [this guide](https://code.visualstudio.com/docs/other/unity)
-3. Install and configure [Git](https://git-scm.com/) on your local machine
-4. (_optional_) Install [GitHub Desktop](https://desktop.github.com/) as a GUI for Git
+2. Configure your Unity settings for proper Gut usage: [Read this guide](https://thoughtbot.com/blog/how-to-git-with-unity).
+3. Install Visual Studio Code. Follow [this guide](https://code.visualstudio.com/docs/other/unity)
+4. Install and configure [Git](https://git-scm.com/) on your local machine
+5. (_optional_) Install [GitHub Desktop](https://desktop.github.com/) as a GUI for Git
 
 # Contribution
 Feel free to help me with my project. Either by **creating new issues** to provide new ideas or feature requests, or in form of **code contribution**. 
