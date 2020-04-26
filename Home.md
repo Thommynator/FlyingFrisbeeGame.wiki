@@ -10,7 +10,7 @@ Feel free to help me with my project. Either by **creating new issues** to provi
 
 ## Issues
 ### Feature / Idea / Improvement
-You have a nice idea for a new feature or you think about way to improve an existing feature? Cool! 👍
+You have a nice idea for a new feature or you think about a way to improve an existing feature? Cool! 👍
 Please use the [**Ideen Vorschlag Template**](https://github.com/Thommynator/FlyingFrisbeeGame/issues/new/choose).
 
 ### Bug 🦗
