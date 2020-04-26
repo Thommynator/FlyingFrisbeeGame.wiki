@@ -6,7 +6,7 @@ You want to start with coding? Consider the following steps:
 4. (_optional_) Install [GitHub Desktop](https://desktop.github.com/) as a GUI for Git
 
 # Contribution
-Feel free to help me with my project. Either by **creating new issues** to provide new ideas or feature requests, or in form of **pull requests**. 
+Feel free to help me with my project. Either by **creating new issues** to provide new ideas or feature requests, or in form of **code contribution**. 
 
 ## Issues
 ### Feature / Idea / Improvement
@@ -17,5 +17,7 @@ Please use the [**Ideen Vorschlag Template**](https://github.com/Thommynator/Fly
 You found an unexpected behavior? Please tell use how to reproduce it. 
 Please use the [**Bug Report Template**](https://github.com/Thommynator/FlyingFrisbeeGame/issues/new/choose)
 
-## Pull Requests
-Always use an issue, that is linked to your pull request, if you want to contribute code to the project.
+## Code Contribution
+You are interested in solving an [issue](https://github.com/Thommynator/FlyingFrisbeeGame/issues)? 
+1. Create a new brach. ℹ **Important:** Use the issue id as prefix in the branch name (e.g. `#27-adapt-player-movement`).
+2. Create a pull request, which is linked to your issue.
