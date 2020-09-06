@@ -1,4 +1,4 @@
-# Getting started
+# Getting Started
 You want to start with coding? Consider the following steps:
 1. Download & install [Unity for Personal Use](https://store.unity.com/de/download-nuo)
 2. Configure your Unity settings for proper Git usage: [Read this guide](https://thoughtbot.com/blog/how-to-git-with-unity).
